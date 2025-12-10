@@ -18,6 +18,10 @@ pids
 *.seed
 *.pid.lock
 
+# Data files
+*.csv
+data.csv
+
 # Coverage directory used by tools like istanbul
 coverage/
 *.lcov
